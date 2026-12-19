@@ -1,0 +1,24 @@
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Datasets
+*.csv
+*.xlsx
+*.json
+data/
+
+# Additional PDFs
+*.pdf
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Model weights
+*.pth
+*.pt
+*.ckpt
+
+# Environment files
+.env
